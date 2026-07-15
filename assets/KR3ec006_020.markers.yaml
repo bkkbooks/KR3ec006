@@ -121,6 +121,7 @@ markers:
   - {type: 'tls:seg', offset: 240, content: '', id: KR3ec006_jc_020-d23.d4.p4s15}
   - {type: punctuation, offset: 244, content: ；, id: KR3ec006_jc_020-bkkpn56}
   - {type: 'tls:seg', offset: 244, content: '', id: KR3ec006_jc_020-d23.d4.p4s16}
+  - {type: substitution, offset: 248, original: 菔, replacement: 蔔, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19395}}
   - {type: punctuation, offset: 249, content: ，, id: KR3ec006_jc_020-bkkpn57}
   - {type: 'tls:seg', offset: 249, content: '', id: KR3ec006_jc_020-d23.d4.p4s17}
   - {type: punctuation, offset: 255, content: ，, id: KR3ec006_jc_020-bkkpn58}
@@ -691,6 +692,8 @@ markers:
   - {type: 'tls:seg', offset: 1351, content: '', id: KR3ec006_jc_020-d23.d25.p4s3}
   - {type: punctuation, offset: 1355, content: ，, id: KR3ec006_jc_020-bkkpn320}
   - {type: 'tls:seg', offset: 1355, content: '', id: KR3ec006_jc_020-d23.d25.p4s4}
+  - {type: substitution, offset: 1355, original: 累, replacement: 纍, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20807}}
+  - {type: substitution, offset: 1356, original: 累, replacement: 纍, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20807}}
   - {type: punctuation, offset: 1362, content: ，, id: KR3ec006_jc_020-bkkpn321}
   - {type: 'tls:seg', offset: 1362, content: '', id: KR3ec006_jc_020-d23.d25.p4s5}
   - {type: punctuation, offset: 1366, content: ，, id: KR3ec006_jc_020-bkkpn322}
@@ -786,4 +789,4 @@ markers:
   - {type: punctuation, offset: 1564, content: 。, id: KR3ec006_jc_020-bkkpn366}
   - {type: xml-element, offset: 1564, content: '', id: KR3ec006_jc_020-d23.d26p4_end, name: p, role: close, attrs: {'xml:id': KR3ec006_jc_020-d23.d26p4}}
   back: []
-hash: sha256:4fdb8d5d013d9743c33a24f5817f251948f64e66a4ca175da34aa15e5f2833f2
+hash: sha256:965423d768f5fe7ef6f8d5ad2e266f6f119f9acda01141743d67b2f53fe8c331
