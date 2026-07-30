@@ -17,7 +17,7 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3ec006_000-jc.yaml, hash: 'sha256:d612cafc5eedde8e7fc9ce6f63240a0dc34992e27d3132e39544c5279ea66490'}
+  - {seq: 0, filename: KR3ec006_000-jc.yaml, hash: 'sha256:86a57a1d4e5bcc4ead40eb3023502ca51a1cc1a39b399d005d96953efb8859c2'}
   - {seq: 1, filename: KR3ec006_001-jc.yaml, hash: 'sha256:a4a28e7dcfb1a4b5abd1b7633e851130762a6227a415cea15023321ebc97d29d'}
   - {seq: 2, filename: KR3ec006_002-jc.yaml, hash: 'sha256:a96cff837623e424a4329bc0518921ec35ef76df9730d3c9b415c19347f8fd45'}
   - {seq: 3, filename: KR3ec006_003-jc.yaml, hash: 'sha256:c6948046fca2e430d8d1d5d219720b63ec4a045178d9cc7ee343ea25e82648b2'}
@@ -36,7 +36,7 @@ assets:
   - {seq: 19, filename: KR3ec006_019-jc.yaml, hash: 'sha256:96c916ccd7e0377f41dacea65539636a927eb4d15a73f30df95602fc4265481f'}
   - {seq: 20, filename: KR3ec006_020-jc.yaml, hash: 'sha256:96107b29296cf65ee867440fa5bed5379eb777053bea440e807a21fbf0ae534f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ec006_000-jc.markers.yaml, hash: 'sha256:d936c5031c474a6da2555a518b7d8f5635128f7b69c05dd11bd562f4e4595418'}
+  - {seq: 0, role: markers, filename: assets/KR3ec006_000-jc.markers.yaml, hash: 'sha256:d5036d256ffbb8672ab835365f00a7cd956b8b0b5afdc13ee2f59931a0456b89'}
   - {seq: 1, role: markers, filename: assets/KR3ec006_001-jc.markers.yaml, hash: 'sha256:4d51cb063c4e2a92f9413ff81a244b81ab7724d878bb928d5a3ca73464e4fd44'}
   - {seq: 2, role: markers, filename: assets/KR3ec006_002-jc.markers.yaml, hash: 'sha256:7a09241ae6cbf61fd03826c0ea6a6c06ca7cc85a3806aeddb938f973ba28f9d5'}
   - {seq: 3, role: markers, filename: assets/KR3ec006_003-jc.markers.yaml, hash: 'sha256:5f51a13f004287d92e51c7f276a2e48eb0725bb9d8b190a0b252063638c6231e'}
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ec006_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 1221
   label: 本草圖經序
@@ -62,8 +62,8 @@ table_of_contents:
     marker_id: KR3ec006_jc_000-d3.h1s1
     span:
     - body
-    - 0
-    - 323
+    - 1221
+    - 1544
   label: 本草圖經奏敕
   type: section
   level: 1
@@ -8407,4 +8407,4 @@ table_of_contents:
   label: 天仙藤
   type: section
   level: 2
-hash: sha256:347a8236404dab97a363abfaf90b71b51e260005be1d9d5d8a8af7f4f13ccffe
+hash: sha256:5e729f3a0f9b2c1ecbf8826496a71f42980ead665d91a15f92b03f7790445f29
